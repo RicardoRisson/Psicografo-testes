@@ -5,7 +5,7 @@ Autores do *Parnaso de Além-Túmulo* para os quais não se encontrou nenhuma ob
 | Autor | O que foi tentado | Situação |
 |---|---|---|
 | Lucindo Filho | `corpus/lucindo filho - Flores Exóticas - hemoteca.pdf`: é a *Revista Maritima Brazileira* (1898), que só cita "Flores exóticas (Obras posthumas), do Lucindo Filho" numa lista bibliográfica. | Nenhum texto dele encontrado. *Flores exóticas* é póstumo (pode entrar, mas falta o PDF do livro). |
-| Souza Caldas | `corpus/souza_caldas__obras_poeticas_tomo_2.pdf`: as *Obras Poéticas* saíram em Paris em 1820–21; o autor morreu em 1814. | Obra póstuma, mas escrita por ele: pode entrar; o PDF é de 1820–21, na grafia da época. Pendente. |
+| Souza Caldas | `corpus/souza_caldas__obras_poeticas_tomo_2.pdf`: as *Obras Poéticas* saíram em Paris em 1820–21; o autor morreu em 1814. | Feito: `main/souza caldas/` com 19 poemas e sonetos e a *Carta a João de Deus Pires Ferreira* (tomo II, 1821). Ficaram fora: os poemas que o editor Stockler diz ter alterado (Odes I, II, III, V, VI, VII, VIII, IX, a cantata *Pigmalião* e *As Aves*), a *Ode sobre o Amor* (do próprio Stockler), as notas do editor, as citações de Camões e Virgílio, o trecho em italiano, inglês, francês e latim da carta e 3 poemas com leitura duvidosa. O tomo I (Salmos vertidos) é tradução. |
 | Juvenal Galeno | `corpus/juvenal_galeno__lendas_e_cancoes_populares.pdf`: não é o livro, é um capítulo acadêmico de 2017 (UFC) que só cita trechos de poemas; o antigo `obras_autorais/poemas_juvenal_galeno.csv` trazia a introdução crítica de outra pessoa. | Falta uma edição de *Lendas e Canções Populares* (1865) para conferir os poemas. |
 
 ## Autores retirados por grafia modernizada
