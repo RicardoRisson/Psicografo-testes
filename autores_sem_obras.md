@@ -4,8 +4,8 @@ Autores do *Parnaso de Além-Túmulo* para os quais não se encontrou nenhuma ob
 
 | Autor | O que foi tentado | Situação |
 |---|---|---|
-| Lucindo Filho | `corpus/lucindo filho - Flores Exóticas - hemoteca.pdf`: é a *Revista Maritima Brazileira* (1898), que só cita "Flores exóticas (Obras posthumas), do Lucindo Filho" numa lista bibliográfica. | Nenhum texto dele encontrado. *Flores exóticas* é póstumo. |
-| Souza Caldas | `corpus/souza_caldas__obras_poeticas_tomo_2.pdf`: as *Obras Poéticas* saíram em Paris em 1820–21; o autor morreu em 1814. | Obra só póstuma. |
+| Lucindo Filho | `corpus/lucindo filho - Flores Exóticas - hemoteca.pdf`: é a *Revista Maritima Brazileira* (1898), que só cita "Flores exóticas (Obras posthumas), do Lucindo Filho" numa lista bibliográfica. | Nenhum texto dele encontrado. *Flores exóticas* é póstumo (pode entrar, mas falta o PDF do livro). |
+| Souza Caldas | `corpus/souza_caldas__obras_poeticas_tomo_2.pdf`: as *Obras Poéticas* saíram em Paris em 1820–21; o autor morreu em 1814. | Obra póstuma, mas escrita por ele: pode entrar; o PDF é de 1820–21, na grafia da época. Pendente. |
 | Juvenal Galeno | `corpus/juvenal_galeno__lendas_e_cancoes_populares.pdf`: não é o livro, é um capítulo acadêmico de 2017 (UFC) que só cita trechos de poemas; o antigo `obras_autorais/poemas_juvenal_galeno.csv` trazia a introdução crítica de outra pessoa. | Falta uma edição de *Lendas e Canções Populares* (1865) para conferir os poemas. |
 
 ## Autores retirados por grafia modernizada
@@ -17,13 +17,13 @@ As fontes abaixo traziam a grafia atualizada pela edição moderna (ex.: "ela", 
 | Artur Azevedo | pasta inteira (*Contos fora de moda*) | |
 | Augusto de Lima | pasta inteira (*Poesias*) | |
 | Augusto dos Anjos | pasta inteira (*Eu e outras poesias*) | |
-| Auta de Souza | pasta inteira (*Horto*) | |
-| Belmiro Braga | pasta inteira (*Parnaso Brasileiro*, grafia de 1943: "sôbre", "dêstes") | |
+| Auta de Souza | pasta inteira (*Horto*) | Erro na retirada: `corpus/auta_de_souza__horto.pdf` é o scan de 1900, na grafia da época. Sendo refeita a partir dele. |
+| Belmiro Braga | pasta inteira (*Parnaso Brasileiro*, grafia de 1943: "sôbre", "dêstes") | Duvidoso: a edição não tem data e a grafia já é a de 1943; falta uma edição anterior. |
 | Bittencourt Sampaio | pasta inteira (*Poesias*, Thesaurus 2005) | |
 | Casimiro de Abreu | pasta inteira (*As Primaveras*) | |
 | Castro Alves | pasta inteira (*Espumas Flutuantes*) | |
 | Cruz e Sousa | pasta inteira (*Broquéis* e outros) | |
-| Dom Pedro II | pasta inteira (diários, charadas e poemas em transcrição modernizada) | |
+| Dom Pedro II | pasta inteira (diários, charadas e poemas em transcrição modernizada) | Os diários e as charadas seguem fora (os 43 PDFs são transcrições modernas). Os poemas voltaram: 7 sonetos e 1 quadra das *Poesias* de 1889 (`corpus/dom_pedro_ii__poesias.pdf`); *A' morte do principe D. Pedro* veio da edição de 1932, porque a p. 1 de 1889 falta no scan. Traduções e textos em francês não entram. |
 | Fagundes Varela | pasta inteira | |
 | José do Patrocínio | pasta inteira (*Os Retirantes*) | |
 | Júlio Dinis | pasta inteira (*As Pupilas do Sr. Reitor*) | |
