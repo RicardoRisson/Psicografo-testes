@@ -32,4 +32,4 @@ As fontes abaixo traziam a grafia atualizada pela edição moderna (ex.: "ela", 
 | Raul de Leoni | pasta inteira (*Luz Mediterrânea*) | |
 | Alberto de Oliveira | 107 poemas e 80 sonetos modernizados; ficaram 46 poemas e 10 sonetos em grafia antiga | |
 | Antero de Quental | 184 poemas, 117 sonetos e 12 linhas de "outros" (*Duas palavras*, *A João de Deus*) | |
-| Olavo Bilac | 93 poemas e 73 sonetos (*Panóplias*, *Via-Láctea*, *Sarças de fogo*, *Alma inquieta*, *As viagens*, *O caçador de esmeraldas*) | `corpus/olavo_bilac__poesias_1902.pdf` é a edição Garnier de 1902 e pode substituir esses textos |
+| Olavo Bilac | 93 poemas e 73 sonetos (*Panóplias*, *Via-Láctea*, *Sarças de fogo*, *Alma inquieta*, *As viagens*, *O caçador de esmeraldas*) | Refeitos a partir de `corpus/olavo_bilac__poesias_1902.pdf` (Garnier, 1902): 9 da *Via-Láctea*, 13 de *Sarças de fogo*, 37 de *Alma inquieta*, 9 de *As viagens*. Os demais ficaram de fora por palavra, acento ou sinal ilegível no scan; *O Brasil* e *O voador* faltam no scan (pp. 235–236); traduções (Calderon, Gautier, Baudelaire, Leconte de Lisle, Pouchkine, Shakespeare, Grandmougin) não entram |
